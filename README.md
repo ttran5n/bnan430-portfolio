@@ -12,6 +12,8 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-775635?style=for-the-badge&logo=linkedin&logoColor=F1F1F1)](https://www.linkedin.com/in/tran-tran-84a170434/)
 [![Tableau Public](https://img.shields.io/badge/TABLEAU_PUBLIC-775635?style=for-the-badge&logo=tableau&logoColor=F1F1F1)](https://public.tableau.com/app/profile/tran.tran5807)
 
+[Adobe Projects](./adobe/README.md) · [Power BI Certificates](./power-bi/README.md) · [AI Fluency](./AI/README.md)
+
 </div>
 
 <br/>
@@ -33,9 +35,9 @@ Business Intelligence · Consumer Insights · Fashion & Retail Analytics · Busi
 ![Tableau](https://img.shields.io/badge/Tableau-775635?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power_BI-775635?style=flat-square)
 ![Excel](https://img.shields.io/badge/Excel-775635?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-CFECEA?style=flat-square)
-![Python](https://img.shields.io/badge/Python-CFECEA?style=flat-square)
-![Adobe Express](https://img.shields.io/badge/Adobe_Express-FFE08A?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-775635?style=flat-square)
+![Python](https://img.shields.io/badge/Python-775635?style=flat-square)
+![Adobe Express](https://img.shields.io/badge/Adobe_Express-775635?style=flat-square)
 
 [Learn more about me](https://flying-lemur-y17z9t.my.canva.site/trantranportfolio/)
 
@@ -45,7 +47,9 @@ Business Intelligence · Consumer Insights · Fashion & Retail Analytics · Busi
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=85&text=Featured%20Work&fontColor=775635&fontSize=35" width="100%" alt="Featured Work"/>
+<h2 align="center">Featured Work</h2>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=5" width="100%" alt=""/>
 
 Three business case studies from BNAN 430 — Data Visualization for Business.
 
@@ -170,7 +174,9 @@ Eligibility does not guarantee conversion, so actual customer response should be
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=85&text=More%20Work&fontColor=775635&fontSize=35" width="100%" alt="More Work"/>
+<h2 align="center">More Work</h2>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=5" width="100%" alt=""/>
 
 Additional projects in business analytics, customer insights, and executive communication.
 
@@ -236,7 +242,7 @@ This project focuses on presenting analytical findings in a clear and concise fo
 
 <div align="center">
 
-[![View PDF](https://img.shields.io/badge/VIEW_WORK_SAMPLE-775635?style=for-the-badge)](https://github.com/user-attachments/files/34252702/TranTran_DataStorytelling.1.pdf)
+[![View PDF](https://img.shields.io/badge/VIEW_WORK_SAMPLE-775635?style=for-the-badge)](./adobe/TranTran_DataStorytelling.pdf)
 
 [View Adobe Express Project](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:1ad7f957-9a89-538b-83b2-05e17e12cf5f?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 
@@ -264,9 +270,7 @@ The presentation addresses this concern by proposing a limited pilot to measure 
 
 <div align="center">
 
-[![View Pitch](https://img.shields.io/badge/VIEW_PRODUCT_PITCH-775635?style=for-the-badge)](https://github.com/user-attachments/files/34948959/trantran_product_pitch.pdf.pdf)
-
-[View Adobe Express Presentation](https://express.adobe.com/id/urn:aaid:sc:VA6C2:0e15e110-84e6-465b-ac67-6253716d14a5?taskID=presentation&templateTaskId=presentation&pageId=7ec6cbe2-6446-4c2f-9b26-6256d26cbbf9&tab=all)
+[![View Pitch](https://img.shields.io/badge/VIEW_PRODUCT_PITCH-775635?style=for-the-badge)](./adobe/trantran_product_pitch.pdf)
 
 </div>
 
@@ -274,7 +278,7 @@ The presentation addresses this concern by proposing a limited pilot to measure 
 
 <div align="center">
 
-[Explore the Adobe folder](./adobe/)
+[![Adobe Portfolio](https://img.shields.io/badge/EXPLORE_ADOBE_PORTFOLIO-775635?style=for-the-badge)](./adobe/README.md)
 
 </div>
 
@@ -282,7 +286,7 @@ The presentation addresses this concern by proposing a limited pilot to measure 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=85&text=Training%20%26%20Credentials&fontColor=775635&fontSize=30" width="100%" alt="Training and Credentials"/>
+<h2 align="center">Training and Credentials</h2>
 
 </div>
 
@@ -294,25 +298,21 @@ The presentation addresses this concern by proposing a limited pilot to measure 
 
 ![Power BI](https://img.shields.io/badge/POWER_BI-775635?style=for-the-badge)
 
-| Course | Completion Date |
-|:---|:---:|
-| Introduction to Power BI | September 28, 2026 |
-| Introduction to DAX in Power BI | October 3, 2026 |
-| Data Visualization in Power BI | October 12, 2026 |
+| Course | Completion Date | Certificate |
+|:---|:---:|:---:|
+| Introduction to Power BI | September 28, 2026 | [![PDF](https://img.shields.io/badge/VIEW_CERTIFICATE-775635?style=flat-square)](./power-bi/Introduction_to_Power_BI.pdf) |
+| Introduction to DAX in Power BI | October 3, 2026 | [![PDF](https://img.shields.io/badge/VIEW_CERTIFICATE-775635?style=flat-square)](./power-bi/Introduction_to_DAX.pdf) |
+| Data Visualization in Power BI | October 12, 2026 | [![PDF](https://img.shields.io/badge/VIEW_CERTIFICATE-775635?style=flat-square)](./power-bi/Data_Visualization_in_Power_BI.pdf) |
 
 </div>
 
 **Skills Developed:** Data modeling, DAX measures, interactive reporting, data exploration, and business intelligence.
 
-- [Introduction to Power BI Certificate](https://www.datacamp.com/completed/statement-of-accomplishment/course/74a35aef866f35ae780698972ba4c0476babbccf)
-- [Introduction to DAX Course](https://www.datacamp.com/courses/introduction-to-dax-in-power-bi)
-- [Data Visualization in Power BI Certificate](https://www.datacamp.com/completed/statement-of-accomplishment/course/7a1f44a175a4d1a5149382ca27f094542eaab007)
-
 <div align="center">
 
 [![Power BI Story](https://img.shields.io/badge/VIEW_POWER_BI_TRAINING_STORY-775635?style=for-the-badge)](https://public.tableau.com/views/PowerBI-DataCampTrainingCertificatesTranTran/PowerBIStory)
 
-[Explore Power BI Certificates](./power-bi/)
+[![Power BI Certificates](https://img.shields.io/badge/EXPLORE_POWER_BI_CERTIFICATES-775635?style=for-the-badge)](./power-bi/README.md)
 
 </div>
 
@@ -335,7 +335,7 @@ The presentation addresses this concern by proposing a limited pilot to measure 
 
 <div align="center">
 
-[![Adobe Credentials](https://img.shields.io/badge/VIEW_ADOBE_CREDENTIALS-775635?style=for-the-badge)](./adobe/)
+[![Adobe Credentials](https://img.shields.io/badge/VIEW_ADOBE_PROJECTS_AND_TRAINING-775635?style=for-the-badge)](./adobe/README.md)
 
 </div>
 
@@ -355,7 +355,7 @@ This training helped me understand how to work with AI responsibly, evaluate its
 
 <div align="center">
 
-[![AI Certificate](https://img.shields.io/badge/VIEW_AI_FLUENCY_CERTIFICATE-775635?style=for-the-badge)](./ai/)
+[![AI Certificate](https://img.shields.io/badge/VIEW_AI_FLUENCY_AND_CERTIFICATE-775635?style=for-the-badge)](./AI/README.md)
 
 </div>
 
@@ -363,7 +363,9 @@ This training helped me understand how to work with AI responsibly, evaluate its
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=85&text=How%20I%20Use%20AI&fontColor=775635&fontSize=35" width="100%" alt="How I Use AI"/>
+<h2 align="center">How I Use AI</h2>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=5" width="100%" alt=""/>
 
 </div>
 
@@ -375,7 +377,7 @@ AI supports my work, but the final analytical decisions and recommendations rema
 
 <div align="center">
 
-[View AI Learning and Documentation](./ai/)
+[![AI Documentation](https://img.shields.io/badge/VIEW_AI_DOCUMENTATION-775635?style=for-the-badge)](./AI/README.md)
 
 </div>
 
@@ -406,7 +408,7 @@ If I did this project again, I would spend more time organizing the dashboard la
 
 **Completed:** September 28, 2026
 
-[View Certificate](https://www.datacamp.com/completed/statement-of-accomplishment/course/74a35aef866f35ae780698972ba4c0476babbccf)
+[View Certificate](./power-bi/Introduction_to_Power_BI.pdf)
 
 ### Introduction to DAX in Power BI
 
@@ -415,6 +417,8 @@ If I did this project again, I would spend more time organizing the dashboard la
 One number I calculated by hand in Flex 3 was profit margin, which I calculated by dividing profit by total sales.
 
 In Power BI, I would create a measure so that profit margin automatically recalculates when users filter by product, region, or time period. This allows decision-makers to explore profitability independently while keeping the calculation consistent.
+
+[View Certificate](./power-bi/Introduction_to_DAX.pdf)
 
 [View Power BI Training Story](https://public.tableau.com/views/PowerBI-DataCampTrainingCertificatesTranTran/PowerBIStory)
 
@@ -428,7 +432,7 @@ I would use Excel for quick calculations, Tableau for visual storytelling, and P
 
 One skill I would like to develop further is publishing and maintaining reports in Power BI Service. My next step is to publish a practice report, test data refreshes, and collect feedback on its usability.
 
-[View Certificate](https://www.datacamp.com/completed/statement-of-accomplishment/course/7a1f44a175a4d1a5149382ca27f094542eaab007)
+[View Certificate](./power-bi/Data_Visualization_in_Power_BI.pdf)
 
 ### Advancing in Excel & Tableau — Part 3
 
@@ -454,13 +458,13 @@ This project taught me the importance of choosing the correct denominator when c
 
 **Completed:** November 1, 2026
 
-[View Executive Work Sample](https://github.com/user-attachments/files/34252702/TranTran_DataStorytelling.1.pdf)
+[View Executive Work Sample](./adobe/TranTran_DataStorytelling.pdf)
 
 ### Product Pitch with Generative AI
 
 **Completed:** November 16, 2026
 
-[View Product Pitch](https://github.com/user-attachments/files/34948959/trantran_product_pitch.pdf.pdf)
+[View Product Pitch](./adobe/trantran_product_pitch.pdf)
 
 **AI Use:** OpenAI ChatGPT assisted with grammar refinement on November 16, 2026.
 
