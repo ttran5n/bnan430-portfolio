@@ -2,15 +2,17 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=140&text=AI%20Fluency&fontColor=775635&fontSize=55" width="100%" alt="AI Fluency"/>
 
-**Responsible AI in Business Analytics | Tran Tran**
+**Tran Tran | Business Analytics**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=FFE08A&height=5" width="100%" alt=""/>
 
 </div>
 
-## My Approach to AI
+## How I Use AI
 
-I use AI as a support tool throughout my analytical process. It helps me identify weaknesses in my dashboards, troubleshoot technical problems, and communicate business recommendations more clearly. I review its suggestions before making changes and remain responsible for my calculations, interpretations, and final recommendations.
+I use AI mainly for feedback, technical questions, and grammar improvement. In my Tableau projects, I complete the analysis and build the dashboards, while AI provides suggestions on how to make my work clearer and easier to understand.
+
+I review the suggestions and decide which changes are appropriate for my projects.
 
 ## AI Fluency Certificate
 
@@ -20,7 +22,7 @@ I use AI as a support tool throughout my analytical process. It helps me identif
 
 **Status:** Completed
 
-Through this course, I learned four important competencies for working with AI: Delegation, Description, Discernment, and Diligence. These principles help me decide when AI is useful, communicate my expectations, evaluate its responses, and take responsibility for the final outcome.
+This course introduced me to the four competencies of AI Fluency: Delegation, Description, Discernment, and Diligence. It helped me understand when to use AI and how to evaluate its responses responsibly.
 
 <div align="center">
 
@@ -30,93 +32,74 @@ Through this course, I learned four important competencies for working with AI: 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=FFE08A&height=5" width="100%" alt=""/>
 
-<h2 align="center">AI-Assisted Dashboard Refinement</h2>
+<h2 align="center">AI Feedback on My Featured Work</h2>
 
-**AI Tool:** OpenAI ChatGPT
+**Tool:** OpenAI ChatGPT
 
 **Date:** December 3, 2026
 
-**Purpose:** Review dashboard clarity, visual hierarchy, accessibility, and the effectiveness of business recommendations.
-
-I used AI feedback to identify potential improvements in my three featured Tableau projects. Rather than applying every suggestion, I considered whether each change would help the intended audience make a business decision.
+I shared screenshots of my Tableau dashboards with ChatGPT to get feedback on readability, organization, and communication. I considered the feedback while making revisions to my existing work.
 
 ### 01 / Southwest Office Solutions — Margin Recovery
 
-**Accepted Suggestions**
+**Feedback considered:**
 
-- Use a stronger action-oriented title that communicates the recommendation.
-- Emphasize Tables as the primary subcategory requiring attention.
-- Reduce unnecessary visual competition between product categories.
+- Make the main recommendation easier to identify.
+- Use a more direct dashboard title.
+- Reduce unnecessary visual distractions.
 
-**Suggestions I Did Not Apply**
+**My approach:**
 
-- I chose not to add more financial charts to the main decision dashboard. Additional charts could distract the audience from the primary recommendation.
+I focused on communicating the profitability problem with Tables and keeping the dashboard relevant to the main business decision.
 
-**Reasoning**
-
-The purpose of this dashboard is to help the decision maker select one product subcategory for margin recovery. Keeping the focus on Tables makes the recommendation easier to understand without requiring the audience to compare unnecessary information.
-
-[View Margin Recovery Dashboard](https://public.tableau.com/app/profile/tran.tran5807/viz/AdvancingTableauandExcel/ExplanatoryDash)
+[View Tableau Dashboard](https://public.tableau.com/app/profile/tran.tran5807/viz/AdvancingTableauandExcel/ExplanatoryDash)
 
 ---
 
 ### 02 / Bear Down Bank — Contactless Card Replacement
 
-**Accepted Suggestions**
+**Feedback considered:**
 
-- Make the number of cards requiring early replacement and the estimated cost more prominent.
 - Improve the readability of information panels.
-- Review dashboard spacing, chart labels, and navigation.
+- Adjust chart spacing and labels.
+- Make dashboard navigation easier to follow.
 
-**Suggestions I Did Not Apply**
+**My approach:**
 
-- I chose not to remove all geographic information from the exploratory dashboard because geographic exploration can still provide useful operational context.
+I focused on making the replacement recommendation clear while keeping the supporting information available for further exploration.
 
-**Reasoning**
-
-The main decision is whether to replace 440 non-contactless cards early for an estimated cost of $3,520. The explanatory dashboard should communicate this recommendation clearly, while the exploratory dashboard allows the audience to investigate supporting information.
-
-[View Contactless Card Replacement Dashboard](https://public.tableau.com/views/Card_Porfolio_Review_TranTran/ExplanatoryDash)
+[View Tableau Dashboard](https://public.tableau.com/views/Card_Porfolio_Review_TranTran/ExplanatoryDash)
 
 ---
 
 ### 03 / Bear Down Bank — Wildcat Rewards Pilot
 
-**Accepted Suggestions**
+**Feedback considered:**
 
-- Make the eligibility rate more prominent when comparing generations.
-- Improve the recommendation to reflect the revised customer segmentation analysis.
-- Make navigation between the exploratory and explanatory dashboards more consistent.
+- Improve the presentation of eligibility rates.
+- Make the recommendation more specific.
+- Keep navigation consistent between dashboards.
 
-**Suggestions I Did Not Apply**
+**My approach:**
 
-- I chose not to use eligible customer counts as the only basis for selecting the target generation.
+I compared customer segments using both eligible customer counts and eligibility rates. I focused on communicating the revised recommendation clearly and distinguishing eligibility from actual customer response.
 
-**Reasoning**
-
-My original recommendation focused on 24 eligible Gen X customers in Texas. After revisiting the analysis, I identified 128 eligible Gen Z customers nationwide, with an eligibility rate of 26.4%.
-
-Comparing eligibility rates within each generation provides a more meaningful comparison than relying on customer counts alone. However, eligibility does not guarantee conversion, so actual customer response should be evaluated during the pilot.
-
-[View Wildcat Rewards Dashboard](https://public.tableau.com/views/CardGrowthAnalysis_TranTran/ExploratoryDashboard)
+[View Tableau Dashboard](https://public.tableau.com/views/CardGrowthAnalysis_TranTran/ExploratoryDashboard)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=5" width="100%" alt=""/>
 
-## My Boundaries When Using AI
+## My Responsibilities
 
-| Area | My Approach |
-|---|---|
-| Calculations | I verify numerical results against the original dataset and analytical tools. |
-| Recommendations | I make the final business decisions based on evidence and the project objectives. |
-| Dashboard Refinement | I evaluate whether each suggestion improves clarity and supports the intended audience. |
-| Confidentiality | I avoid sharing confidential business information or sensitive personal data. |
-| Transparency | I disclose AI assistance when required and take responsibility for the final work. |
+- Review calculations and results using the original data.
+- Understand and explain my analytical methods.
+- Make the final decisions about dashboard revisions.
+- Evaluate AI feedback rather than accepting every suggestion.
+- Avoid sharing confidential or sensitive information.
+- Disclose AI assistance when required.
 
-## What I Learned
+## Reflection
 
-Working with AI has helped me become more critical of my own analytical work. I learned that a suggestion can make a dashboard look better without necessarily making it more useful for the decision maker.
-
-My goal is to use AI to improve my analytical process while continuing to develop independent problem-solving skills and business judgment.
+AI feedback helped me notice details that I might have overlooked while reviewing my dashboards. I find it useful for getting a second perspective, but understanding the data and explaining my recommendations are still the most important parts of my learning process.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=FFE08A&height=5" width="100%" alt=""/>
 
