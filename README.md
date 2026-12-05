@@ -51,7 +51,7 @@ Business Intelligence · Consumer Insights · Fashion & Retail Analytics · Busi
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=5" width="100%" alt=""/>
 
-Three business case studies from BNAN 430 — Data Visualization for Business.
+Three business case studies from BNAN 430 - Data Visualization for Business.
 
 </div>
 
@@ -78,7 +78,7 @@ Three business case studies from BNAN 430 — Data Visualization for Business.
 
 Its negative profit margin is nearly three times the magnitude of Bookcases' margin of −2.93%. Reviewing pricing and discount practices would help identify opportunities for improving profitability.
 
-**Built with:** Tableau and Excel — calculated fields, profitability analysis, interactive filters, focus color, and visual storytelling.
+**Built with:** Tableau and Excel - calculated fields, profitability analysis, interactive filters, focus color, and visual storytelling.
 
 <div align="center">
 
@@ -113,7 +113,7 @@ Its negative profit margin is nearly three times the magnitude of Bookcases' mar
 
 Allow the remaining 1,253 non-contactless cards expiring within six months to follow their normal replacement cycle. This approach supports contactless adoption while avoiding unnecessary early-replacement costs.
 
-**Built with:** Tableau and Excel — data relationships, date calculations, interactive filters, information panels, and navigation buttons.
+**Built with:** Tableau and Excel - data relationships, date calculations, interactive filters, information panels, and navigation buttons.
 
 <div align="center">
 
@@ -160,7 +160,7 @@ Although Millennials have a similar number of eligible customers, Gen Z has a hi
 
 Eligibility does not guarantee conversion, so actual customer response should be evaluated before expanding the campaign.
 
-**Built with:** Tableau — FIXED LOD calculations, parameters, data relationships, customer segmentation, eligibility analysis, and navigation buttons.
+**Built with:** Tableau - FIXED LOD calculations, parameters, data relationships, customer segmentation, eligibility analysis, and navigation buttons.
 
 <div align="center">
 
@@ -195,7 +195,7 @@ Additional projects in business analytics, customer insights, and executive comm
 
 <div align="center">
 
-### IMDb — Brand Standards Application
+### IMDb - Brand Standards Application
 
 ![IMDb](https://img.shields.io/badge/AUDIENCE_ENGAGEMENT-775635?style=flat-square)
 
@@ -226,7 +226,7 @@ The percentages represent the share of movies reaching at least 10,000 IMDb vote
 
 <div align="center">
 
-### Adobe Express — Data Storytelling
+### Adobe Express - Data Storytelling
 
 ![Adobe](https://img.shields.io/badge/EXECUTIVE_COMMUNICATION-775635?style=flat-square)
 
@@ -252,7 +252,7 @@ This project focuses on presenting analytical findings in a clear and concise fo
 
 <div align="center">
 
-### Adobe Express — Product Pitch with Generative AI
+### Adobe Express - Product Pitch with Generative AI
 
 ![Adobe](https://img.shields.io/badge/BUSINESS_PRESENTATION-775635?style=flat-square)
 
@@ -294,7 +294,7 @@ The presentation addresses this concern by proposing a limited pilot to measure 
 
 <div align="center">
 
-### Power BI — DataCamp
+### Power BI - DataCamp
 
 ![Power BI](https://img.shields.io/badge/POWER_BI-775635?style=for-the-badge)
 
@@ -390,7 +390,7 @@ AI supports my work, but the final analytical decisions and recommendations rema
 <details>
 <summary>View BNAN 430 coursework and reflections</summary>
 
-### Advancing in Excel & Tableau — Part 1
+### Advancing in Excel & Tableau - Part 1
 
 **Business Question:** Which product subcategory should Southwest Office Solutions prioritize for margin recovery?
 
@@ -398,7 +398,7 @@ AI supports my work, but the final analytical decisions and recommendations rema
 
 If I did this project again, I would spend more time organizing the dashboard layout and making the main recommendation easier to identify.
 
-### Advancing in Excel & Tableau — Part 2
+### Advancing in Excel & Tableau - Part 2
 
 **Business Question:** Where is Southwest Office Solutions losing money after considering the cost of serving its accounts?
 
@@ -434,7 +434,7 @@ One skill I would like to develop further is publishing and maintaining reports 
 
 [View Certificate](./power-bi/Data_Visualization_in_Power_BI.pdf)
 
-### Advancing in Excel & Tableau — Part 3
+### Advancing in Excel & Tableau - Part 3
 
 **Business Question:** Which non-contactless cards should Bear Down Bank replace early, and what will it cost?
 
@@ -442,7 +442,7 @@ One skill I would like to develop further is publishing and maintaining reports 
 
 If I did this project again, I would establish a clearer visual hierarchy earlier so the recommended replacement group stands out immediately.
 
-### Advancing in Excel & Tableau — Part 4
+### Advancing in Excel & Tableau - Part 4
 
 **Business Question:** Which customer segment should receive the Wildcat Rewards Card pilot mailing?
 
