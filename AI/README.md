@@ -26,7 +26,7 @@ This course introduced me to the four competencies of AI Fluency: Delegation, De
 
 <div align="center">
 
-[![View Certificate](https://img.shields.io/badge/VIEW_AI_FLUENCY_CERTIFICATE-775635?style=for-the-badge)](./certificate-p4v7jxd6465k-1788927284.pdf)
+[![View Certificate](https://img.shields.io/badge/VIEW_AI_FLUENCY_CERTIFICATE-775635?style=for-the-badge)](./Anthropic%20AI%20Fluency%20Certificate.pdf)
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=FFE08A&height=5" width="100%" alt=""/>
