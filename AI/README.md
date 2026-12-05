@@ -39,7 +39,7 @@ This course introduced me to the four competencies of AI Fluency: Delegation, De
 
 I shared screenshots of my Tableau dashboards with ChatGPT to get feedback on readability, organization, and communication. I considered the feedback while making revisions to my existing work.
 
-### 01 / Southwest Office Solutions — Margin Recovery
+### 01 / Southwest Office Solutions - Margin Recovery
 
 **Feedback considered:**
 
@@ -55,7 +55,7 @@ I focused on communicating the profitability problem with Tables and keeping the
 
 ---
 
-### 02 / Bear Down Bank — Contactless Card Replacement
+### 02 / Bear Down Bank - Contactless Card Replacement
 
 **Feedback considered:**
 
@@ -71,7 +71,7 @@ I focused on making the replacement recommendation clear while keeping the suppo
 
 ---
 
-### 03 / Bear Down Bank — Wildcat Rewards Pilot
+### 03 / Bear Down Bank - Wildcat Rewards Pilot
 
 **Feedback considered:**
 
