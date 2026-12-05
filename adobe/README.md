@@ -33,9 +33,9 @@ This project presents my original recommendation to target eligible Gen X custom
 
 <div align="center">
 
-[![View Work Sample](https://img.shields.io/badge/VIEW_EXECUTIVE_WORK_SAMPLE-775635?style=for-the-badge)](https://github.com/user-attachments/files/34252702/TranTran_DataStorytelling.1.pdf)
+[![View Work Sample](https://img.shields.io/badge/VIEW_EXECUTIVE_WORK_SAMPLE-775635?style=for-the-badge)](./TranTran_DataStorytelling.pdf)
 
-[View Adobe Express Project](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:1ad7f957-9a89-538b-83b2-05e17e12cf5f?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+[![Adobe Express](https://img.shields.io/badge/VIEW_ADOBE_EXPRESS_PROJECT-CFECEA?style=for-the-badge)](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:1ad7f957-9a89-538b-83b2-05e17e12cf5f?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 
 </div>
 
@@ -65,7 +65,7 @@ This project presents my original recommendation to target eligible Gen X custom
 
 <div align="center">
 
-[![View Product Pitch](https://img.shields.io/badge/VIEW_PRODUCT_PITCH-775635?style=for-the-badge)](https://github.com/user-attachments/files/34948959/trantran_product_pitch.pdf.pdf)
+[![View Product Pitch](https://img.shields.io/badge/VIEW_PRODUCT_PITCH-775635?style=for-the-badge)](./trantran_product_pitch.pdf)
 
 </div>
 
@@ -73,12 +73,16 @@ This project presents my original recommendation to target eligible Gen X custom
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=FFE08A&height=5" width="100%" alt=""/>
 
-## Training and Credentials
+<h2 align="center">Training and Credentials</h2>
+
+<div align="center">
 
 | Training | Completion Date |
 |---|---|
 | Data Storytelling with Adobe Express | November 1, 2026 |
 | Product Pitch with Generative AI | November 16, 2026 |
+
+</div>
 
 ## Skills Developed
 
