@@ -4,8 +4,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=200&text=TRAN%20TRAN&fontColor=775635&fontSize=65&desc=Business%20Analytics%20Portfolio&descSize=22&descAlignY=78" width="100%" alt="Tran Tran - Business Analytics Portfolio"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=775635&height=8" width="100%" alt=""/>
-
 
 **University of Arizona · Eller College of Management**
 
