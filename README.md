@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=FFE08A&height=7" width="100%" alt=""/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=210&text=Tran%20Tran&fontColor=775635&fontSize=75&desc=Business%20Analytics%20Portfolio&descSize=23&descAlignY=80" width="100%" alt="Tran Tran | Business Analytics Portfolio"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=210&text=Tran%20Tran&fontColor=775635&fontSize=75&desc=Business%20Analytics%20Portfolio&descSize=23&descAlignY=80" width="100%" alt="Tran Tran | Data Visualization Portfolio"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=775635&height=5" width="100%" alt=""/>
 
@@ -166,8 +166,6 @@ Eligibility does not guarantee conversion, so actual customer response should be
 
 [![View Dashboard](https://img.shields.io/badge/VIEW_INTERACTIVE_DASHBOARD-775635?style=for-the-badge&logo=tableau&logoColor=F1F1F1)](https://public.tableau.com/views/CardGrowthAnalysis_TranTran/ExploratoryDashboard)
 
-[Read the design justification](https://public.tableau.com/app/profile/tran.tran5807/viz/CardGrowthAnalysis_TranTran/DesignJustification)
-
 </div>
 
 <br/>
@@ -226,73 +224,6 @@ The percentages represent the share of movies reaching at least 10,000 IMDb vote
 
 <div align="center">
 
-### Adobe Express - Data Storytelling
-
-![Adobe](https://img.shields.io/badge/EXECUTIVE_COMMUNICATION-775635?style=flat-square)
-
-</div>
-
-**For:** Jordan Ellis, VP of Card Growth at Bear Down Bank
-
-An executive work sample presenting my original recommendation to target eligible Gen X customers in Texas for the Wildcat Rewards Card pilot mailing.
-
-This project focuses on presenting analytical findings in a clear and concise format for an executive audience.
-
-**Completed:** November 1, 2026
-
-<div align="center">
-
-[![View PDF](https://img.shields.io/badge/VIEW_WORK_SAMPLE-775635?style=for-the-badge)](./adobe/TranTran_DataStorytelling.pdf)
-
-[View Adobe Express Project](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:1ad7f957-9a89-538b-83b2-05e17e12cf5f?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
-
-</div>
-
----
-
-<div align="center">
-
-### Adobe Express - Product Pitch with Generative AI
-
-![Adobe](https://img.shields.io/badge/BUSINESS_PRESENTATION-775635?style=flat-square)
-
-</div>
-
-**For:** Jordan Ellis, VP of Card Growth at Bear Down Bank
-
-A six-week pilot proposal to evaluate customer response to the Wildcat Rewards Card before committing to a broader rollout.
-
-**Key Challenge:** Why invest in Gen X when only 24 eligible customers were identified?
-
-The presentation addresses this concern by proposing a limited pilot to measure actual customer response and campaign feasibility.
-
-**Completed:** November 16, 2026
-
-<div align="center">
-
-[![View Pitch](https://img.shields.io/badge/VIEW_PRODUCT_PITCH-775635?style=for-the-badge)](./adobe/trantran_product_pitch.pdf)
-
-</div>
-
-*These Adobe Express projects reflect my original analysis before the final Tableau portfolio revisions.*
-
-<div align="center">
-
-[![Adobe Portfolio](https://img.shields.io/badge/EXPLORE_ADOBE_PORTFOLIO-775635?style=for-the-badge)](./adobe/README.md)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<h2 align="center">Training and Credentials</h2>
-
-</div>
-
-<br/>
-
-<div align="center">
 
 ### Power BI - DataCamp
 
