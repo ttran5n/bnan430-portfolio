@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=FFE08A&height=7" width="100%" alt=""/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=210&text=TRAN%20TRAN&fontColor=775635&fontSize=75&desc=Business%20Analytics%20Portfolio&descSize=23&descAlignY=80" width="100%" alt="Tran Tran | Data Visualization Portfolio"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=210&text=TRAN%20TRAN&fontColor=775635&fontSize=75&desc=Business%20Analytics%20Portfolio&descSize=23&descAlignY=80" width="100%" alt="TRAN TRAN | Data Visualization Portfolio"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=775635&height=5" width="100%" alt=""/>
 
