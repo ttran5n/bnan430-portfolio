@@ -425,7 +425,7 @@ If I did this project again, I would establish the brand colors, typography, and
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=100&text=Tran%20Tran&fontColor=775635&fontSize=40" width="100%" alt="Tran Tran"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=CFECEA&height=100&text=TRAN%20TRAN&fontColor=775635&fontSize=40" width="100%" alt="Tran Tran"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=FFE08A&height=7" width="100%" alt=""/>
 
